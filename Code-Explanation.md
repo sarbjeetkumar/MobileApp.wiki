@@ -1,10 +1,11 @@
 ### How i get a image at random place 
 
-`  public void createGhost()
+`  
+
+public void createGhost()
         {
             ghostcount();
-
-           
+ 
              int randomNumber =  ran.Next(0 , 5);
 
             int randomX = ran.Next(1 , 6);
