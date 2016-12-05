@@ -1,0 +1,1 @@
+How i come up with idea , I had a lot of idea to make a app to help kids to learn something .  I was reading a article on internet and thats how i come up with idea here is the link to the article http://www.dailydot.com/debug/ghost-hunting-apps-haunted-nyc/ 
