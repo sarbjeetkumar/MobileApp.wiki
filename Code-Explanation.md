@@ -79,3 +79,12 @@ Secondly i made columns in grid in the grid and place the image at random place 
         }
 
 `
+
+Then i call the constructor of the related class for example if green ghost is placed on the grid then call green ghost constructor by calling gGhost = new GreenGhost(), and  from current class constructor call  getFinalKillImage(); method which actually call another method and changes the current image to blood drop image .
+
+
+
+
+
+
+
