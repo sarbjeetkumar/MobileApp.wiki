@@ -83,7 +83,59 @@ Secondly i made columns in grid in the grid and place the image at random place 
 Then i call the constructor of the related class for example if green ghost is placed on the grid then call green ghost constructor by calling gGhost = new GreenGhost(), and  from current class constructor call  getFinalKillImage(); method which actually call another method and changes the current image to blood drop image .
 
 
+###How i check score and update minimum and maximum ghosts .
 
+`
+
+ //init method check score and set min and max ghosts on the screen  
+        public  void init()
+        {
+            //check score and do changes in game
+            //check for how many user missed 
+            //decide to continue or game over 
+
+            if(score == 30)
+            {
+                minimumGhosts = 2;
+                maximumGhosts = 4;
+                
+            }
+
+            if(score == 50)
+            {
+                minimumGhosts = 3;
+                maximumGhosts = 5;
+            }
+
+
+            else if (countGhosts > 30 && score < 50)
+            {
+                //do something  
+                Timer.Stop();
+
+
+                this.Frame.Navigate(typeof(ScorePage));
+
+
+            }
+
+            else if (countGhosts > 40 && score < 80)
+            {
+                //do something  
+                Timer.Stop();
+
+
+                this.Frame.Navigate(typeof(ScorePage));
+
+
+            }
+
+
+        }
+
+
+
+`
 
 
 
