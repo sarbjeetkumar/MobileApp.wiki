@@ -137,6 +137,5 @@ Then i call the constructor of the related class for example if green ghost is p
 
 `
 
-
-
+This Method does some decision statements and decide what to do according to score and how many ghosts user missed .
 
