@@ -5,13 +5,11 @@
 public void createGhost()
         {
             ghostcount();
- 
+
              int randomNumber =  ran.Next(0 , 5);
 
             int randomX = ran.Next(1 , 6);
-            int randomY = ran.Next(1, 6);
-
-            
+            int randomY = ran.Next(1, 6);       
             switch (randomNumber)
             {
                 
@@ -26,4 +24,6 @@ public void createGhost()
                         gGhost = new GreenGhost();`
 
 
+First I generate the random number .
 
+Secondly i made columns in grid in the grid and place the image at random place . calling the method(gGhost.getImage()).
